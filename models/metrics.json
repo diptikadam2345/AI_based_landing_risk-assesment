@@ -1,0 +1,25 @@
+{
+  "regressor": {
+    "mae": 1.0633,
+    "rmse": 1.5091,
+    "r2": 0.9752,
+    "cv_r2_mean": 0.9758,
+    "cv_r2_std": 0.0018
+  },
+  "classifier": {
+    "accuracy": 0.9275
+  },
+  "feature_importance": {
+    "slope": 0.25119645718254796,
+    "roughness": 0.5550844046267168,
+    "rock_density": 0.14196480632079297,
+    "crater_density": 0.03311901256070186,
+    "surface_variance": 0.0028532837360463565,
+    "elevation_variation": 0.0022523660799145923,
+    "texture_score": 0.0022603958432470734,
+    "surface_stability": 0.011269273650032378
+  },
+  "training_samples": 1600,
+  "test_samples": 400,
+  "note": "Prototype evaluation on synthetic data"
+}
